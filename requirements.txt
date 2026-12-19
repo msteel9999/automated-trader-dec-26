@@ -1,0 +1,3 @@
+pandas>=1.3
+yfinance>=0.2
+multitasking==0.0.11  # newer versions break on Python 3.8
